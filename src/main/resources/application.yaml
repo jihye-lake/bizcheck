@@ -1,3 +1,8 @@
 spring:
   application:
     name: bizcheck
+
+business:
+  api:
+    service-key: 34218a7693a3bf5f4de6dce59a2be33feda41bce8b458d750a72d348c2bc48a9
+    url : https://api.odcloud.kr/api/nts-businessman/v1/status
