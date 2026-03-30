@@ -5,7 +5,7 @@ import com.jihye.bizcheck.dto.BusinessResponseDto;
 import com.jihye.bizcheck.service.BusinessService;
 import org.springframework.web.bind.annotation.*;
 
-@RestController //이 클래스는 API 응답용 컨트롤러임
+@RestController //API 응답용 컨트롤러임
 @RequestMapping("/api/business") //컨트롤러의 기본 주소
 public class BusinessController {
 
