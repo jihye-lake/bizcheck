@@ -10,5 +10,5 @@ import java.util.List;
 //public List<String> getB_no() { ... }
 //public void setB_no(List<String> b_no) { ... }
 public class ExternalRequestDto {
-    private List<String> b_no; //외부 API 요구사항 때문에 추가
+    private List<String> b_no; //외부 API 요구사항 때문에 추가!
 }
